@@ -908,7 +908,7 @@
       <span>Телефон — необязательно</span>
       <input type="tel" id="dmPhone" maxlength="20" placeholder="+7 ___ ___-__-__" inputmode="tel" autocomplete="tel">
     </label>
-    <a class="btn magnet" id="dmGo" href="demos/auto/" target="_blank" rel="noopener">Открыть демо <span class="btn__arrow">→</span></a>
+    <a class="btn magnet" id="dmGo" href="https://mensori-dev.github.io/demos/auto/" target="_blank" rel="noopener">Открыть демо <span class="btn__arrow">→</span></a>
     <p class="dm__hint">Демо — пример, а не ваш сайт: название и телефон в нём подставятся. Настоящий соберу за два-три дня, покажу до оплаты.</p>
   </div>
 </div>
@@ -2106,7 +2106,7 @@ const wordsIn = (el, opts) => {
     const ph = phoneEl.value.trim();
     if (n) p.set('n', n);
     if (ph) p.set('p', ph);
-    go.href = 'demos/' + kind + '/' + (p.toString() ? '?' + p.toString() : '');
+    go.href = 'https://mensori-dev.github.io/demos/' + kind + '/' + (p.toString() ? '?' + p.toString() : '');
   };
 
   const open = (on, from) => {
