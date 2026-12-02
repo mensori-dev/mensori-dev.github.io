@@ -1247,6 +1247,9 @@ footer a:hover{color:var(--accent)}
 }
 .bp:hover em{color:var(--red)}
 .pnote{max-width:70ch;margin:0 auto;text-align:center}
+.pnote--tight{margin-top:22px}
+.pnote a{color:var(--ink);border-bottom:1px solid var(--rule)}
+.pnote a:hover{color:var(--red);border-color:var(--red)}
 .pnote p{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 14px}
 .pnote b{color:var(--ink);font-weight:700}
 .prices__cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:clamp(20px,4vh,40px) 0 clamp(40px,7vh,70px)}
