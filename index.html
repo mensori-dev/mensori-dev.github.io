@@ -5,15 +5,16 @@
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mensoridev — сайты для малого бизнеса</title>
-<meta name="description" content="Лендинги и сайты-визитки на чистом HTML, CSS и JavaScript. Без конструкторов и подписок. 7 000 ₽ за лендинг, два-три дня.">
+<meta name="description" content="Разработка и доработка сайтов для малого бизнеса. Посмотрите интерактивные демо, действующее приложение и обсудите свой сайт с Максимом Менсори.">
 <meta name="theme-color" content="#0a0a0b">
 <meta property="og:title" content="Mensoridev — сайты для малого бизнеса">
-<meta property="og:description" content="Чистый код, адаптив, измеримая скорость. 7 000 ₽ за лендинг, 2–3 дня.">
+<meta property="og:description" content="Лендинг с нуля или конкретная правка существующего сайта. Демонстрационные проекты, цены и короткая заявка.">
 <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png?v=2" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="assets/site.css?v=20261202a">
+<link rel="stylesheet" href="assets/portfolio.css">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <link rel="canonical" href="https://mensori-dev.github.io/">
 <meta property="og:site_name" content="MENSORIDEV">
@@ -65,6 +66,7 @@
 <script src="assets/goals.js"></script>
 </head>
 <body>
+<a class="folio-skip" href="#main-content">К содержанию</a>
 
 <div class="progress" id="progress"></div>
 
@@ -77,12 +79,11 @@
   <a href="#process"><span class="rail__lb">Как работаю</span><span class="rail__bar"></span></a>
   <a href="#contact"><span class="rail__lb">Контакты</span><span class="rail__bar"></span></a>
 </nav>
-<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__dot"></span></div>
 
 <header class="top" id="top">
   <div class="shell">
     <a class="logo" href="index.html">mensoridev</a>
-    <nav class="nav">
+    <nav class="nav" aria-label="Основное меню">
       <a href="#works"><i>01</i>Работы</a>
       <a href="uslugi.html"><i>02</i>Цены</a>
       <a href="#brief"><i>03</i>Заявка</a>
@@ -94,7 +95,7 @@
     <span class="clock" id="clock"></span>
     <div class="top__cta">
       <a class="tel" href="tel:+79020153104" aria-label="Позвонить: +7 902 015-31-04"><svg class="tel__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span class="tel__num">+7 902 015-31-04</span></a>
-      <a class="top__msg" href="https://wa.me/79020153104?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%E2%80%94%20%D1%85%D0%BE%D1%87%D1%83%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%B0." target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp" data-src="top">
+      <a class="top__msg" href="https://wa.me/79020153104?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%BF%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D1%83." target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp" data-src="top">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.86-3.12-.2-.32a8.19 8.19 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
       </a>
       <a class="top__msg" href="https://t.me/mensorip" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram" data-src="top">
@@ -106,92 +107,70 @@
 </header>
 
 <!-- ============ ПЕРВЫЙ ЭКРАН ============ -->
-<section class="hero hero--poster">
-  <div class="shell hero__p">
-    <div class="hero__meta">
-      <span class="mono">удалённо · сайты для малого бизнеса</span>
-      <span class="mono hero__meta-r">демо — до оплаты</span>
-    </div>
-
-    <h1 class="caps" data-spin>Лендинг<br>за <em>7&nbsp;000&nbsp;₽</em>.<br>два-три дня</h1>
-
-    <div class="hero__base">
-      <p class="lead">Страница под ключ: макет, вёрстка, адаптив, форма заявки, публикация. Домен и хостинг оформляются на вас — оплачиваете напрямую, без наценки.</p>
-      <div class="hero__cta">
-        <a class="btn magnet" href="https://wa.me/79020153104?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0." target="_blank" rel="noopener" data-src="hero">Написать в WhatsApp</a>
-        <a class="btn magnet" href="https://t.me/mensorip?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0." target="_blank" rel="noopener" data-src="hero">Написать в Telegram</a>
-        <button class="btn btn--line magnet" type="button" id="demoBtn" aria-haspopup="dialog" aria-controls="demoModal">Показать демо <span class="btn__arrow">→</span></button>
+<main id="main-content" tabindex="-1">
+<section class="folio-hero" aria-labelledby="folio-title">
+  <div class="shell">
+    <div class="folio-register"><span><i aria-hidden="true"></i> Максим Менсори · веб-разработка</span><span>Новые сайты / Доработки</span></div>
+    <div class="folio-poster">
+      <div class="folio-poster__grid" aria-hidden="true"></div>
+      <h1 id="folio-title"><span>Сайты</span><span>для <em>дела<span class="folio-period">.</span></em></span></h1>
+      <p class="folio-description">Разрабатываю лендинги для малого бизнеса и дорабатываю существующие сайты: от мобильной вёрстки до формы заявки.</p>
+      <div class="folio-actions">
+        <a class="folio-primary" href="#brief">Обсудить одну задачу <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a class="folio-link" href="#works">Посмотреть примеры <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
       </div>
     </div>
-
-    <div class="hero__foot">
-      <a class="mono hero__foot-l" href="#works">Избранные работы · смотреть <span class="btn__arrow">↓</span></a>
-      <a class="mono" href="#brief">заявка в два поля <span class="btn__arrow">→</span></a>
-    </div>
+    <div class="folio-rule"><span>Чистый код / Адаптивная вёрстка</span><span>Без обязательной подписки</span></div>
   </div>
 </section>
-
-<!-- ============ ТИКЕР ============ -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__row">
-    <span>лендинги <b>·</b> визитки <b>·</b> каталоги <b>·</b> правки <b>·</b> перенос <b>·</b> pwa <b>·</b> присмотр <b>·</b>&nbsp;</span>
-    <span>лендинги <b>·</b> визитки <b>·</b> каталоги <b>·</b> правки <b>·</b> перенос <b>·</b> pwa <b>·</b> присмотр <b>·</b>&nbsp;</span>
-  </div>
-</div>
 
 <!-- ============ РАБОТЫ И ЦЕНА: витрина ============ -->
 <section class="sec sec--tight showcase" id="works">
   <div class="shell">
     <div class="showcase__head">
-      <p class="mono">избранные работы</p>
-      <h2 class="caps caps--lg">Избранные сайты и приложение с расписанием для техникума</h2>
-      <p class="lead">Демонстрационные сайты и действующее приложение. Индивидуальный сайт соберу под ваше дело.</p>
+      <h2 class="caps caps--lg">Избранные работы<sup aria-hidden="true" style="font:500 11px/1 monospace;color:#a6a5a0;margin-left:8px;vertical-align:super">06</sup></h2>
+      <p class="lead">Пять демо-сайтов, одно действующее приложение. Все примеры можно открыть.</p>
     </div>
 
+    <div class="showcase__rail">
+      <a class="wframe" href="https://mensori-dev.github.io/chkt/" target="_blank" rel="noopener" data-src="works">
+        <span class="wframe__win"><img src="assets/works/chkt.webp" alt="Приложение с расписанием пар для техникума на двух телефонах" width="1200" height="900" loading="eager"></span>
+        <span class="wframe__lb"><i>Действующее приложение · ЧКТ</i><b>Расписание техникума</b></span>
+      </a>
+      <a class="wframe" href="https://mensori-dev.github.io/demos/lilysroom/" target="_blank" rel="noopener" data-src="works">
+        <span class="wframe__win"><img src="assets/works/lilysroom.webp" alt="Сайт студии дизайна интерьера Lilys room: журнальный коллаж с фото интерьера" loading="lazy"></span>
+        <span class="wframe__lb"><i>Демо · дизайн интерьера</i><b>Проект и мебель под миллиметры</b></span>
+      </a>
+      <a class="wframe" href="https://mensori-dev.github.io/demos/cafe/" target="_blank" rel="noopener" data-src="works">
+        <span class="wframe__win"><img src="assets/works/cafe.webp" alt="Сайт кофейни: тёмный первый экран с чашкой кофе" loading="lazy"></span>
+        <span class="wframe__lb"><i>Демо · кофейня</i><b>Сцена с зерном и бронь стола</b></span>
+      </a>
+      <a class="wframe" href="https://mensori-dev.github.io/demos/salon/" target="_blank" rel="noopener" data-src="works">
+        <span class="wframe__win"><img src="assets/works/salon.webp" alt="Сайт салона красоты" loading="lazy"></span>
+        <span class="wframe__lb"><i>Демо · салон красоты</i><b>Запись без звонка</b></span>
+      </a>
+      <a class="wframe" href="https://mensori-dev.github.io/demos/dental/" target="_blank" rel="noopener" data-src="works">
+        <span class="wframe__win"><img src="assets/works/dental.webp" alt="Сайт стоматологии: крупный заголовок и схема зуба" loading="lazy"></span>
+        <span class="wframe__lb"><i>Демо · стоматология</i><b>Смета лечения до начала работы</b></span>
+      </a>
+      <a class="wframe" href="https://mensori-dev.github.io/demos/agency/" target="_blank" rel="noopener" data-src="works">
+        <span class="wframe__win"><img src="assets/works/agency.webp" alt="Сайт студии: анимации на скролле и кейсы" loading="lazy"></span>
+        <span class="wframe__lb"><i>Демо · сайт студии</i><b>Анимации на скролле</b></span>
+      </a>
+    </div>
+
+    <p class="folio-gallery-help">Листайте работы в сторону →</p>
     <div class="showcase__sign" id="price">
+      <span class="folio-price-label">Базовый лендинг</span>
       <span class="showcase__sum">7 000 ₽</span>
       <span class="showcase__term">2–3 дня</span>
       <span class="showcase__cond">демо до оплаты · домен и хостинг на вас</span>
     </div>
 
-    <div class="showcase__rail">
-      
-      
-      
-      <a class="wframe" href="https://mensori-dev.github.io/demos/salon/" target="_blank" rel="noopener" data-src="works">
-        <span class="wframe__win"><img src="assets/works/salon.webp" alt="Сайт салона красоты" loading="lazy"></span>
-        <span class="wframe__lb"><i>04 · салон красоты</i><b>Запись без звонка</b></span>
-      </a>
-      
-      
-      <a class="wframe" href="https://mensori-dev.github.io/demos/cafe/" target="_blank" rel="noopener" data-src="works">
-        <span class="wframe__win"><img src="assets/works/cafe.webp" alt="Сайт кофейни: тёмный первый экран с чашкой кофе" loading="lazy"></span>
-        <span class="wframe__lb"><i>07 · кофейня</i><b>Сцена с зерном и бронь стола</b></span>
-      </a>
-      <a class="wframe" href="https://mensori-dev.github.io/demos/dental/" target="_blank" rel="noopener" data-src="works">
-        <span class="wframe__win"><img src="assets/works/dental.webp" alt="Сайт стоматологии: крупный заголовок и схема зуба" loading="lazy"></span>
-        <span class="wframe__lb"><i>08 · стоматология</i><b>Смета лечения до начала работы</b></span>
-      </a>
-      
-      
-      
-      <a class="wframe" href="https://mensori-dev.github.io/demos/agency/" target="_blank" rel="noopener" data-src="works">
-        <span class="wframe__win"><img src="assets/works/agency.webp" alt="Сайт студии: анимации на скролле и кейсы" loading="lazy"></span>
-        <span class="wframe__lb"><i>12 · сайт студии</i><b>Анимации на скролле</b></span>
-      </a>
-      <a class="wframe" href="https://mensori-dev.github.io/chkt/" target="_blank" rel="noopener" data-src="works">
-        <span class="wframe__win"><img src="assets/works/chkt.webp" alt="Приложение с расписанием пар для техникума на двух телефонах" loading="lazy"></span>
-        <span class="wframe__lb"><i>13 · приложение</i><b>Расписание техникума</b></span>
-      </a>
-      <a class="wframe" href="https://mensori-dev.github.io/demos/lilysroom/" target="_blank" rel="noopener" data-src="works">
-        <span class="wframe__win"><img src="assets/works/lilysroom.webp" alt="Сайт студии дизайна интерьера Lilys room: журнальный коллаж с фото интерьера" loading="lazy"></span>
-        <span class="wframe__lb"><i>14 · дизайн интерьера</i><b>Проект и мебель под миллиметры</b></span>
-      </a>
-    </div>
-
     <div class="showcase__foot">
-      <p class="showcase__note">Отзывов пока нет — я начал в 2026-м. Поэтому 50 % на старте и два круга правок бесплатно.</p>
+      <p class="showcase__note">Для базового лендинга: 50 % на старте, два круга правок включены. Доработку существующего сайта оценю отдельно после просмотра страницы.</p>
       <div class="showcase__btns">
+        <button class="folio-demo" type="button" id="demoBtn" aria-haspopup="dialog" aria-controls="demoModal">Подставить название в демо</button>
         <a class="btn btn--line magnet" href="uslugi.html">Полный прайс <span class="btn__arrow">→</span></a>
         <a class="btn btn--line magnet" href="raboty.html">Подробнее о проектах <span class="btn__arrow">→</span></a>
       </div>
@@ -205,15 +184,21 @@
     <div class="brief__head">
       <div>
         <span class="mono">[ бриф ]</span>
-        <h2>Расскажите о проекте</h2>
+        <h2>Что нужно сделать?</h2>
       </div>
       <span class="mono">займёт минуту</span>
     </div>
 
+    <noscript><p>Чтобы обсудить задачу без формы, <a class="folio-link" href="https://t.me/mensorip">напишите в Telegram</a> или <a class="folio-link" href="https://wa.me/79020153104">в WhatsApp</a>.</p></noscript>
     <form class="form" id="briefForm" novalidate>
+      <fieldset class="folio-intents">
+      <legend>С чего начнём?</legend>
+      <div><label><input type="radio" name="project_intent" value="new">Новый сайт</label><label><input type="radio" name="project_intent" value="fix">Доработка сайта</label></div>
+      <p id="intent-hint" aria-live="polite">Опишите задачу своими словами. Ссылку на ваш сайт можно добавить ниже.</p>
+      </fieldset>
       <label class="fld">
         <span>Ваше имя<i>*</i></span>
-        <input type="text" name="name" placeholder="как к вам обращаться" required>
+        <input type="text" name="name" autocomplete="given-name" placeholder="как к вам обращаться" required>
       </label>
 
       <label class="fld">
@@ -274,17 +259,17 @@
       </label>
 
       <div class="form__foot">
-        <button class="btn magnet" type="submit">Отправить в WhatsApp</button>
-        <button class="btn magnet" type="button" id="briefTg">Отправить в Telegram</button>
-        <span class="form__note" id="briefNote">откроется чат с готовым текстом</span>
+        <button class="btn magnet" type="submit">Открыть в WhatsApp</button>
+        <button class="btn magnet" type="button" id="briefTg">Открыть в Telegram</button>
+        <span class="form__note" id="briefNote">Текст откроется в мессенджере. Отправите его сами.</span>
       </div>
 
       <div class="form__next">
         <span class="mono form__next-t">что будет после отправки</span>
         <ol class="form__next-list">
           <li><b>01</b><span>Отвечу в тот же день</span></li>
-          <li><b>02</b><span>Покажу демо с вашим названием</span></li>
-          <li><b>03</b><span>Если понравится — 50 % и работа</span></li>
+          <li><b>02</b><span>Уточню задачу и предложу решение</span></li>
+          <li><b>03</b><span>Согласуем объём и условия до старта</span></li>
         </ol>
       </div>
 
@@ -872,6 +857,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- ============ ДЕМО: модалка ============ -->
 <div class="dm" id="demoModal" hidden>
   <div class="dm__veil" data-dm-close></div>
@@ -914,7 +901,7 @@
   </div>
 </footer>
 
-<script src="assets/vendor/lenis.min.js"></script>
+
 <script>
 /* ---------- цели Метрики: goal() живёт в assets/goals.js ---------- */
 const PHONE = '79020153104';
@@ -1351,13 +1338,15 @@ const setRail = (on) => {
 if (railBox && railBtn) {
   railBtn.addEventListener('click', (e) => {
     e.stopPropagation();
-    setRail(!railBox.classList.contains('open'));
+    const open = !railBox.classList.contains('open');
+    setRail(open);
+    if (open) railBox.querySelector('a').focus();
   });
   railBox.addEventListener('click', (e) => { if (e.target.closest('a')) setRail(false); });
   document.addEventListener('click', (e) => {
     if (railBox.classList.contains('open') && !railBox.contains(e.target) && !railBtn.contains(e.target)) setRail(false);
   });
-  addEventListener('keydown', (e) => { if (e.key === 'Escape') setRail(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && railBox.classList.contains('open')) { setRail(false); railBtn.focus(); } });
 }
 /* ---------- личное дело: лист заполняется по мере прокрутки ---------- */
 (() => {
@@ -1519,39 +1508,7 @@ addEventListener('resize', onScroll);
 addEventListener('load', onScroll);
 onScrollUI(); checkReveal(); checkScenes(); checkCounters(); checkPin(); checkChat(); checkLayers(); checkMosaic(); checkBand(); checkRail();
 
-/* ---------- курсор ---------- */
-const cur = document.getElementById('cursor');
-const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
-if (fine) {
-  document.body.classList.add('cursor-on');
-  let cx = innerWidth / 2, cy = innerHeight / 2, tx = cx, ty = cy;
-  addEventListener('mousemove', (e) => { tx = e.clientX; ty = e.clientY; cur.style.opacity = 1; }, { passive: true });
-  const loop = () => {
-    cx += (tx - cx) * 0.18; cy += (ty - cy) * 0.18;
-    cur.style.transform = 'translate3d(' + cx + 'px,' + cy + 'px,0)';
-    requestAnimationFrame(loop);
-  };
-  loop();
-  document.addEventListener('mouseover', (e) => {
-    cur.classList.toggle('is-hot', !!e.target.closest('a,button,summary'));
-  });
-  addEventListener('mousedown', () => cur.classList.add('is-down'));
-  addEventListener('mouseup', () => cur.classList.remove('is-down'));
-  document.addEventListener('mouseleave', () => { cur.style.opacity = 0; });
-}
-
-/* ---------- магнитные кнопки ---------- */
-if (fine) {
-  document.querySelectorAll('.magnet').forEach((btn) => {
-    btn.addEventListener('mousemove', (e) => {
-      const r = btn.getBoundingClientRect();
-      const dx = (e.clientX - r.left - r.width / 2) / r.width;
-      const dy = (e.clientY - r.top - r.height / 2) / r.height;
-      btn.style.transform = 'translate(' + (dx * 10).toFixed(1) + 'px,' + (dy * 7).toFixed(1) + 'px)';
-    });
-    btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
-  });
-}
+const fine = matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches;
 
 /* ---------- наклон карточек ---------- */
 if (fine) {
@@ -1963,6 +1920,16 @@ const wordsIn = (el, opts) => {
   /* ошибки: подсвечиваем само поле и подводим к нему, а не только пишем под кнопкой */
   const nameEl = form.querySelector('[name=name]');
   const taskEl = form.querySelector('[name=task]');
+  const hint = document.getElementById('intent-hint');
+  const intentTexts = {
+    new: 'Что должно быть на странице и что должен сделать посетитель?',
+    fix: 'Дайте ссылку на сайт и укажите, что именно нужно изменить.'
+  };
+  form.querySelectorAll('[name=project_intent]').forEach((el) => el.addEventListener('change', () => {
+    hint.textContent = intentTexts[el.value];
+    taskEl.placeholder = el.value === 'fix' ? 'Ссылка на страницу и нужная правка' : 'Для кого сайт и какая задача у страницы';
+  }));
+
   const consentEl = form.querySelector('[name=consent]');
   const markBad = (el, on) => {
     if (!el) return;
@@ -2042,6 +2009,7 @@ const wordsIn = (el, opts) => {
       d.get('time') ? 'Срок: ' + d.get('time') : null,
       budget ? 'Бюджет: ' + budget : null,
       '',
+      d.get('project_intent') ? 'Тип задачи: ' + (d.get('project_intent') === 'fix' ? 'Доработка сайта' : 'Новый сайт') : null,
       'Задача: ' + task,
       '',
       'Согласие на обработку персональных данных: да'
@@ -2065,7 +2033,7 @@ const wordsIn = (el, opts) => {
     note.textContent = 'открываю WhatsApp…';
     const win = window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(text), '_blank');
     showFallback(text);
-    /* цель — фактическая отправка: форма прошла проверку и текст заявки готов, а не клик по кнопке */
+    /* Готовый текст передан мессенджеру; это не подтверждение доставки сообщения. */
     goal('brief_submit');
     afterSend(text, win);
   });
@@ -2119,7 +2087,15 @@ const wordsIn = (el, opts) => {
 
   btn.addEventListener('click', () => open(true, 'btn'));
   modal.addEventListener('click', (e) => { if (e.target.closest('[data-dm-close]')) open(false); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) open(false); });
+  document.addEventListener('keydown', (e) => {
+    if (modal.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); open(false); return; }
+    if (e.key !== 'Tab') return;
+    const items = [...modal.querySelectorAll('button:not([disabled]), input, a[href]')];
+    const first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
   types.forEach((t) => t.addEventListener('click', () => {
     kind = t.dataset.demo;
     types.forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
@@ -2209,25 +2185,6 @@ document.querySelectorAll('.sel').forEach((box) => {
   sync();
 });
 
-/* ---------- плавная прокрутка (Lenis) ---------- */
-(() => {
-  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  if (!window.Lenis) return;
-  const lenis = new Lenis({ lerp: 0.15, wheelMultiplier: 1, smoothWheel: true, syncTouch: false, overscroll: false });
-  const rafLoop = (time) => { lenis.raf(time); requestAnimationFrame(rafLoop); };
-  requestAnimationFrame(rafLoop);
-  document.querySelectorAll('a[href^="#"]').forEach((a) => {
-    a.addEventListener('click', (e) => {
-      const href = a.getAttribute('href');
-      if (!href || href.length < 2) return;
-      const el = document.querySelector(href);
-      if (!el) return;
-      e.preventDefault();
-      lenis.scrollTo(el, { offset: -88, duration: 1.2 });
-    });
-  });
-  window.__lenis = lenis;
-})();
 </script>
 <script src="assets/tel.js"></script>
 </body>
